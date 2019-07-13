@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|2
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GTX 970
+|-
+
+|'''Classes'''
+|GART
+|-
+
+|'''Access'''
+|CCM, ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+Home to works of art—or works of shame and self-deprecation, depending on your outlook. Residing in the basement of CCM, this art lab has dual-monitors, art programs pre-installed, and machines good enough to run them; when they’re in the mood. Some say you can hear the cries of stressed game artists from the fourth floor, which would make sense, because there’s a stairwell next to the damn room.
+|}
