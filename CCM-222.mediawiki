@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GTX 1080 Ti
+|-
+
+|'''Classes'''
+|EGD
+|-
+
+|'''Access'''
+|CCM, ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+The primary domain of Quality Assurance and Cody’s ''former'' home. Only one monitor here, but (on paper, at least) these are some of the best computers Champlain has.
+|}
