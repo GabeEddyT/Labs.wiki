@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GTX 1070
+|-
+
+|'''Classes'''
+|EGD
+|-
+
+|'''Access'''
+|CCM, ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+Taking a look at the spec sheet, one would assume that these computers are great, and fast, and always run perfectly fine. When designers touch them, however, these PCs tend to prove the opposite. As the secondary home for QA, it’ll be occupied from 5:30–7:30 on Mondays, Thursdays, and Saturdays. Other than that, this lab has a pretty open schedule.
+|}
