@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (4K)
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GTX 1080 Ti
+|-
+
+|'''Classes'''
+|EGD, GAA
+|-
+
+|'''Access'''
+|ITS, CCM
+|-
+
+|colspan="2" |
+=== Flavour text ===
+Home to many grunge and vaporwave-filled gaming sessions, and occasionally, work. For either task, the innards of these computers will suffice, so long as you have enough space for your repo, and don’t mind the single—albeit huge and 4K—screen life.
+|}
