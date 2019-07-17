@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|2 (1080p)
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GTX 1080 Ti
+|-
+
+|'''Classes'''
+|EGP/GPR, CSI
+|-
+
+|'''Access'''
+|CCM, ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+Home to all sorts of fun and enlightening classes such as Game Architecture, Game AI, and Graphics of all kinds. Programs that you’ll probably need will not be installed by default, but at least there are dual-monitors; and most of them aren’t horrible. To the outside world, the writing on the wall may look like archaic inscriptions of a defunct language. To the programmers frantically scribbling them to solve graphics problems, they make even less sense.
+|}
