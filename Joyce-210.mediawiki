@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (5K)
+|-
+
+|'''Graphics'''
+|AMD Radeon R9 380
+|-
+
+|'''Classes'''
+|CSI, DAT
+|-
+
+|'''Access'''
+|ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+A CS lab filled with Macs that serve the hallowed purpose of emulating your favorite Linux distribution.
+|}
