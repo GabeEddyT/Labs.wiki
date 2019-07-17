@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (1080p)
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GT 210
+|-
+
+|'''Classes'''
+|CSI, MTH
+|-
+
+|'''Access'''
+|ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+A CS PC lab. Since Computer Science majors clearly don’t care for performant parts, why bother? These machines are equipped with GT 210s, and roar at the sight of any modern webpage.
+|}
