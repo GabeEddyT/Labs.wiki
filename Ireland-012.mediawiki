@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (5K)
+|-
+
+|'''Graphics'''
+|AMD Radeon RX 580
+|-
+
+|'''Classes'''
+|GDD, BRD, COM, ART, IXD
+|-
+
+|'''Access'''
+|CCM, ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+There are Macs in the basement of Ireland?
+|}
