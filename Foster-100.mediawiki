@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (1080p)
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GT 210
+|-
+
+|'''Classes'''
+|FOR
+|-
+
+|'''Access'''
+|ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+A Digital Forensics lab by day... actually, that’s pretty much all it’s good for. Move along, now.
+|}
