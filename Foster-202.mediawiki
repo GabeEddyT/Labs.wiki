@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (1080p)
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GT 210
+|-
+
+|'''Classes'''
+|SEC, NET, SYS
+|-
+
+|'''Access'''
+|~
+|-
+
+|colspan="2" |
+=== Flavour text ===
+Made specifically for Cyber Security. Or Networking. Beats me.
+|}
