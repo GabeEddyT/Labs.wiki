@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (5K)
+|-
+
+|'''Graphics'''
+|AMD Radeon R9 380
+|-
+
+|'''Classes'''
+|GDD, CRE
+|-
+
+|'''Access'''
+|CCM, ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+A Mac lab at the precipice of CCM. They have a tendency to start flashing randomly, subsequently refusing to be functional. But at a mere $2,299 a piece, can you really complain?
+|}
