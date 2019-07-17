@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (5K)
+|-
+
+|'''Graphics'''
+|AMD Radeon RX 580
+|-
+
+|'''Classes'''
+|FLM, BRD, GDD
+|-
+
+|'''Access'''
+|CCM, ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+Are the open Macs across the hall not doing it for you? Are you afraid of the number 12? You’ve come to the adequate place.
+|}
