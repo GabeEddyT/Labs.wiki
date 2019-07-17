@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (5K)
+|-
+
+|'''Graphics'''
+|AMD Radeon R9 380
+|-
+
+|'''Classes'''
+|SON, FLM
+|-
+
+|'''Access'''
+|CCM
+|-
+
+|colspan="2" |
+=== Flavour text ===
+I’m sure it’s music to ''someone’s'' ears.
+|}
