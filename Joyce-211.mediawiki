@@ -1,0 +1,21 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (1080p)
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GT 210
+|-
+
+|'''Classes'''
+|CSI, WEB, LEG
+|-
+
+|'''Access'''
+|ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+Like its cousin on the block, Joyce 201, this is a CS PC lab. Woo.
+|}
