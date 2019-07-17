@@ -1,0 +1,23 @@
+{| class="wikitable"
+|'''Monitors'''
+|1 (1080p)
+|-
+
+|'''Graphics'''
+|Nvidia GeForce GT 210
+|-
+
+|'''Classes'''
+|CSI, CIT, ECN, ENP
+|-
+
+|'''Access'''
+|ITS
+|-
+
+|colspan="2" |
+=== Flavour text ===
+You climbed all those steps to the top floor of this library and your reward is... ''this''?
+
+I had a more witty description here, but Champlain has since replaced the old laptops with big boxes armed with the same performance.
+|}
