@@ -1,6 +1,6 @@
 {| class="wikitable"
 |'''Monitors'''
-|1
+|1 (1080p)
 |-
 
 |'''Graphics'''
